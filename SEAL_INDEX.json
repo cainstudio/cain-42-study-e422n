@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e422n-negative-knowledge-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e422n-negative-knowledge-2026-11-27/",
+   "decision_id": "fd_9ad9bf8af8784b80b82d488b",
+   "ip_flagged": 0,
+   "merkle_root": "a7d54b9770eddf4ea50235edca47db6b3f5f840b33dde94303692bb2359a0def",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000582",
+   "seal_number": 582,
+   "sealed_at": "2026-11-27T15:20:11Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}
